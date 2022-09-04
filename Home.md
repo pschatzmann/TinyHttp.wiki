@@ -9,3 +9,23 @@ The server expects doLoop() calls in the Arduino loop(). This process extension 
 You can setup a easy logger that can be accessed with a Webbrowser.
 
 [Example](https://github.com/pschatzmann/TinyHttp/blob/main/examples/serverLog/serverLog.ino)
+
+### [ExtensionMusicFileStream](https://pschatzmann.github.io/TinyHttp/html/classtinyhttp_1_1_extension_music_file_stream.html)
+MP3 files do not contain any header information, so their content can be pushed to browsers, even if we are in the middle of the stream. This process extensions processes mp3 files in a directory sequentially and writes the actual content to all open browser requests.
+
+[Example](https://github.com/pschatzmann/TinyHttp/blob/main/examples/serverMP3/serverMP3.ino)
+
+### [ExtensionSD](https://pschatzmann.github.io/TinyHttp/html/classtinyhttp_1_1_extension_s_d.html)
+Provides access to files on a SD drive.  
+
+[Example](https://github.com/pschatzmann/TinyHttp/blob/main/examples/serverSD/serverSD.ino)
+
+### [ExtensionSDStreamed](https://pschatzmann.github.io/TinyHttp/html/classtinyhttp_1_1_extension_s_d_streamed.html)
+Provides access to files on a SD drive. The file content is streamed back in small chunks, therefore __huge files__ are supported! 
+
+[Example](https://github.com/pschatzmann/TinyHttp/blob/main/examples/serverSD/serverSD.ino)
+
+
+
+
+
