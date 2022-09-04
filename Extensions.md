@@ -1,4 +1,3 @@
-## Extensions
 
 ### [ExtensionESPTask](https://pschatzmann.github.io/TinyHttp/html/classtinyhttp_1_1_extension_e_s_p_task.html)
 The server expects doLoop() calls in the Arduino loop(). This process extension starts an ESP32 Task, and does these calls automatically in the background.
