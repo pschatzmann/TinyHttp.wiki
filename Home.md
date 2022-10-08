@@ -1,3 +1,9 @@
+## Forms Processing / Webservices
+
+- [A simple Html Form & Using Ajax](https://www.pschatzmann.ch/home/2022/10/07/tinyhttp-a-simple-form-using-ajax/)
+- [Storing Html on an External Server](https://www.pschatzmann.ch/home/2022/10/08/tinyhttp-storing-html-on-an-external-server/)
+
+
 ## Extensions
 
 ### [ExtensionStream](https://pschatzmann.github.io/TinyHttp/html/classtinyhttp_1_1_extension_stream.html)
